@@ -5,3 +5,6 @@
 
 /261222/audio/*
   Cache-Control: public, max-age=31536000, immutable
+
+/anna-archive-die-young/audio/*
+  Cache-Control: public, max-age=31536000, immutable

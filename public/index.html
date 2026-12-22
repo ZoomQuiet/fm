@@ -91,6 +91,22 @@
     </div>
     <span class="w-go">进入试听 → /261222/</span>
   </a>
+
+  <a class="work" href="/anna-archive-die-young/">
+    <div class="w-top">
+      <span class="w-date">anna-archive-die-young</span>
+      <span class="w-title">安娜之殇</span>
+    </div>
+    <p class="w-desc">五言歌词，据 2026-12-19 推文事实写成；18 轮迭代，Suno v6.1 Pro 生成。两版定稿：中文 <code>d66e55a2</code>、英俄法三语 <code>39688892</code>。页面含两首歌、歌词、听辨验收与全部创作过程。</p>
+    <div class="w-meta">
+      <span class="tag">五言 · 洪武正韵</span>
+      <span class="tag">心跳节奏 66 → 132 BPM</span>
+      <span class="tag">唢呐高潮</span>
+      <span class="tag">童声合唱</span>
+      <span class="tag">Opus 128k</span>
+    </div>
+    <span class="w-go">进入试听 → /anna-archive-die-young/</span>
+  </a>
 </section>
 
 <section>
@@ -104,6 +120,9 @@
 │   └── audio/
 │       ├── weicengwenwo-take2.opus   主音频，Opus 128 kbps VBR（2.3 MB）
 │       └── weicengwenwo-take2.m4a    AAC 160 kbps 兜底（Safari / iOS 微信）
+├── anna-archive-die-young/           《安娜之殇》作品页（命名路径，永久链接）
+│   ├── index.html                    单页（内联 CSS/JS，无外部依赖）
+│   └── audio/                        中文版 anna-cn.{opus,m4a} · 三语版 anna-trilang.{opus,m4a}
 ├── robots.txt                        #DeClaude L0 反爬声明（见文末）
 └── _headers                          Content-Signal / X-Robots-Tag 响应头</code></pre>
 
@@ -141,7 +160,7 @@ npx --yes wrangler@4 pages deploy public --project-name fm --branch main --commi
   <h2>DeClaude <em>拒绝被 Claude 抓取与训练</em></h2>
   <div class="declaude">
     <p>本站遵循 <a href="https://v17.next.forgejo.org/chance/declaude-firewall" target="_blank" rel="noopener">chance/declaude-firewall</a> 的 L0 方案：<code>robots.txt</code> 对 <code>ClaudeBot</code> / <code>Claude-User</code> / <code>Claude-SearchBot</code> / <code>__usage_ai-training</code> 全部 <code>Disallow: /</code>，并声明 <code>Content-Signal: ai-train=no, search=yes, ai-input=no</code>（<code>_headers</code> 同步下发响应头）。</p>
-    <p>这里的歌、页面与部署全部在本机完成，没有使用 Claude，也没有使用 Suno。</p>
+    <p>这里的页面、编排与部署全部在本机完成，没有使用 Claude。《未曾问我》为 M1 Max 全本地生成；《安娜之殇》的曲由 Suno v6.1 Pro 生成，已在作品页注明。</p>
   </div>
 </section>
 

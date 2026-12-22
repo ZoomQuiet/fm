@@ -9,6 +9,7 @@
 | 路径 | 作品 | 说明 |
 |---|---|---|
 | [`/261222/`](https://fm.zoomquiet.io/261222/) | 《未曾问我》take 2 | `zhnv#41 v2 §8` 中文歌词，`mlx-community/MiniMax-Music3-8bit` 在 M1 Max 上全本地生成；页面含歌词、创作过程、实验详情（选型 / 量化对比 / 实测数据 / 质检）、#DeClaude 声明 |
+| [`/anna-archive-die-young/`](https://fm.zoomquiet.io/anna-archive-die-young/) | 《安娜之殇》 | 据 @Curingieul 2026-12-19 推文事实写成的五言歌词（洪武正韵十七阳韵）；18 轮迭代，Suno v6.1 Pro 生成两版定稿：中文 `d66e55a2`、英俄法三语 `39688892`；页面含两首歌、歌词、听辨验收、版本沿革与创作过程；全过程记录见 [ZoomQuiet/fm#2](https://github.com/ZoomQuiet/fm/issues/2) |
 
 ## 目录
 
@@ -20,6 +21,13 @@ public/
 │   └── audio/
 │       ├── weicengwenwo-take2.opus   主音频，Opus 128 kbps VBR（2.3 MB）
 │       └── weicengwenwo-take2.m4a    AAC 160 kbps 兜底（Safari / iOS 微信）
+├── anna-archive-die-young/           《安娜之殇》作品页（命名路径，永久链接）
+│   ├── index.html                    单页（内联 CSS/JS，无外部依赖）
+│   └── audio/
+│       ├── anna-cn.opus              中文版 d66e55a2，Opus 128 kbps VBR
+│       ├── anna-cn.m4a               AAC 160 kbps 兜底
+│       ├── anna-trilang.opus         三语版 39688892，Opus 128 kbps VBR
+│       └── anna-trilang.m4a          AAC 160 kbps 兜底
 ├── robots.txt                        #DeClaude L0：禁止 ClaudeBot / Claude-User / Claude-SearchBot / __usage_ai-training
 └── _headers                          Content-Signal: ai-train=no, search=yes, ai-input=no
 ```
