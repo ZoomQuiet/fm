@@ -1,0 +1,22 @@
+# fm.zoomquiet.io — #DeClaude opt-out (L0 advisory signals)
+# Ref: https://v17.next.forgejo.org/chance/declaude-firewall
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+# Machine-readable AI training preference signal:
+# IETF draft-kelley-aipref-training-preference-signal-01
+User-agent: __usage_ai-training
+Disallow: /
+
+# Normal search engines remain allowed.
+# Cloudflare Content-Signal (contentsignals.org): no AI training / input, search ok.
+User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
