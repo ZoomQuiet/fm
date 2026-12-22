@@ -341,7 +341,7 @@
       td=document.getElementById('tDur'),st=document.getElementById('pState');
   function fmt(s){if(!isFinite(s)||s<0)s=0;var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
   function setBtn(p){ip.style.display=p?'none':'block';iz.style.display=p?'block':'none';b.setAttribute('aria-label',p?'暂停':'播放');}
-  b.addEventListener('click',function(){ if(a.paused){a.play().catch(function(){st.textContent='无法播放，请用下方链接下载';});} else a.pause(); });
+  b.addEventListener('click',function(){ if(a.paused){a.play().catch(function(){st.textContent='浏览器阻止了自动播放，请再点一次播放';});} else a.pause(); });
   a.addEventListener('play',function(){setBtn(true);st.textContent='正在播放 · 建议佩戴耳机';});
   a.addEventListener('pause',function(){setBtn(false);st.textContent='已暂停';});
   a.addEventListener('ended',function(){setBtn(false);st.textContent='播放结束 · 可重播';sk.value=0;sk.style.setProperty('--p','0%');});
